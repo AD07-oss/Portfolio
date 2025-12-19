@@ -1,0 +1,48 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+}
+
+
+h1 {
+    margin-bottom: 40px;
+}
+
+
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.nav-buttons a {
+    text-decoration: none;
+    padding: 15px 25px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-buttons a:hover {
+    background-color: #217dbb;
+}
+
+
+.back-link {
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    color: #000;
+}
